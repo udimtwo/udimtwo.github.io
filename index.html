@@ -172,8 +172,7 @@
             <li>Concurrent matches in one server — an independent session object per table,
                 each running its own state machine</li>
             <li>Server-authoritative auction — bidding, turn order, budget and roster
-                validation, anti-stall rules that guarantee every seat leaves with a full
-                roster</li>
+                validation, anti-stall rules so every seat ends with a full roster</li>
             <li>176 experiences scored on live CCU, with a verification script checking every
                 place, icon and CCU record against Roblox web APIs</li>
             <li>~25 screens on one shared theming module — draft board, crate opening, results
@@ -203,12 +202,42 @@
           </p>
           <ul class="spec">
             <li>Instance-free simulation — fixed timestep, circle-vs-AABB, grid broadphase</li>
-            <li>Pooled rendering, flat cost at five balls or four hundred</li>
+            <li>Pooled rendering, flat cost at any ball count</li>
             <li>Seven ball types and thirteen level layouts held as data</li>
             <li>Server-authoritative purchases, economy invariant asserted at load</li>
           </ul>
           <a class="btn btn-outline btn-sm" href="https://www.roblox.com/games/87259589692104/Idle-Breakout" target="_blank" rel="noopener">
             Play Idle Breakout
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- Split or Steal -->
+      <article class="proj reveal">
+        <div class="proj-shots">
+          <button class="shot-btn" data-full="media/split-or-steal.jpg" aria-label="Enlarge artwork: Split or Steal">
+            <img src="media/split-or-steal.jpg" width="635" height="356" loading="lazy" decoding="async"
+                 alt="Split or Steal artwork — a crying Roblox character behind a wooden sign reading SPLIT STEAL, with a green and a red button below it and stacks of gold bars behind.">
+          </button>
+        </div>
+        <div class="proj-body">
+          <span class="card-kind">Contract work</span>
+          <h3>Split or Steal</h3>
+          <p class="proj-lede">
+            Three systems added to a live game's existing codebase.
+          </p>
+          <ul class="spec">
+            <li>AI opponent — reads the pot on a log scale (250 → 25M) and quick chat, bluffs
+                less often than it tells the truth, and locks in on a fixed delay so timing
+                doesn't leak the choice</li>
+            <li>Playtime rewards — client counts down locally, server revalidates unlock time
+                and prior claims on every request</li>
+            <li>Server-tracked tutorial that persists across sessions</li>
+            <li>A new collectable chair end-to-end — model, config, index, reward hookup</li>
+          </ul>
+          <a class="btn btn-outline btn-sm" href="https://www.roblox.com/games/138156130371107/Split-or-Steal" target="_blank" rel="noopener">
+            Play Split or Steal
             <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
         </div>
@@ -232,8 +261,8 @@
           <ul class="spec">
             <li>Custom flight controller — hold-to-fly, hovering, bank-to-turn, afterburner,
                 speed-scaled lateral thrust</li>
-            <li>Camera bound to input, not the physics body — an <code>AlignOrientation</code>
-                constraint chases attitude on the rigid body, so collisions stay physical</li>
+            <li>Camera reads attitude directly while an <code>AlignOrientation</code> constraint
+                chases it on the rigid body, so collisions stay physical</li>
             <li>Procedural city — 196 towers from a seeded RNG, height falloff, neon trim</li>
             <li>Chase camera — occlusion raycasting, speed-scaled FOV, scroll zoom</li>
           </ul>
@@ -256,8 +285,8 @@
           <span class="card-kind">System</span>
           <h3>Momentum Movement</h3>
           <p class="proj-lede">
-            A first-person controller that replaces Roblox's Humanoid physics entirely, for
-            momentum-based FPS movement in the Source lineage.
+            A first-person controller that replaces Roblox's Humanoid physics entirely to get
+            momentum-based FPS movement.
           </p>
           <ul class="spec">
             <li>Humanoid disabled, physics rebuilt — custom gravity, single-box collider,
@@ -288,7 +317,7 @@
           <span class="card-kind">Template</span>
           <h3>+1 Speed Simulator Template</h3>
           <p class="proj-lede">
-            A finished simulator meant to be reskinned and shipped, not a prototype.
+            A complete simulator, built to be reskinned and shipped.
           </p>
           <ul class="spec">
             <li>Levels, rebirth with permanent multipliers, six stacking multiplier sources</li>
@@ -315,7 +344,7 @@
           <span class="card-kind">Module</span>
           <h3>Keyboard Module</h3>
           <p class="proj-lede">
-            Input handling for keyboard-driven games, where response time is the whole experience.
+            Input handling for keyboard-driven games where response time matters.
           </p>
           <a class="btn btn-outline btn-sm" href="https://www.roblox.com/games/126819865389590/Keyboard-Module" target="_blank" rel="noopener">
             View on Roblox
