@@ -145,22 +145,45 @@ $$('.copy-btn').forEach(b => b.addEventListener('click', () => copyDiscord(b)));
    ============================================================ */
 const lb      = $('#lightbox');
 const lbImg   = $('#lightboxImg');
+const lbVid   = $('#lightboxVideo');
 const lbCap   = $('#lightboxCap');
 let lbOpener  = null;
 
 function openLightbox(btn) {
-  const img = btn.querySelector('img');
-  lbImg.src = btn.dataset.full;
-  lbImg.alt = img ? img.alt : '';
+  const video = btn.dataset.video;
+
+  if (video) {
+    lbImg.hidden = true;
+    lbImg.removeAttribute('src');
+    lbVid.hidden = false;
+    lbVid.src = video;                    // set on open, so nothing downloads before
+    lbVid.play().catch(() => {});         // blocked autoplay just leaves the controls
+  } else {
+    stopVideo();
+    lbImg.hidden = false;
+    lbImg.src = btn.dataset.full;
+    const img = btn.querySelector('img');
+    lbImg.alt = img ? img.alt : '';
+  }
+
   const cap = btn.closest('figure')?.querySelector('figcaption');
   lbCap.innerHTML = cap ? cap.innerHTML : '';
   lb.hidden = false;
   lbOpener = btn;
   $('#lightboxClose').focus();
 }
+
+function stopVideo() {
+  lbVid.pause();
+  lbVid.removeAttribute('src');           // drop the buffer so it stops downloading
+  lbVid.load();
+  lbVid.hidden = true;
+}
+
 function closeLightbox() {
   lb.hidden = true;
-  lbImg.src = '';
+  stopVideo();
+  lbImg.removeAttribute('src');
   if (lbOpener) { lbOpener.focus(); lbOpener = null; }
 }
 

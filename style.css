@@ -326,6 +326,18 @@ a{ color:inherit; }
 .shot-btn:hover img{ transform:scale(1.04); }
 .shot-btn:hover::after{ opacity:1; transform:none; }
 
+/* A video thumbnail advertises itself — the play badge stays visible rather
+   than waiting for hover, which never happens on touch. */
+.shot-btn.is-video{ cursor:pointer; }
+.shot-btn.is-video::after{
+  content:"▶"; opacity:1; transform:none;
+  inset:auto auto 50% 50%; translate:-50% 50%;
+  width:52px; height:52px; border-radius:50%;
+  font-size:1.1rem; padding-left:3px;
+  background:rgba(5,6,10,.6); border-color:rgba(255,255,255,.5);
+}
+.shot-btn.is-video:hover::after{ background:rgba(5,6,10,.8); scale:1.08; }
+
 /* ============================================================
    Lightbox
    ============================================================ */
@@ -341,12 +353,14 @@ a{ color:inherit; }
   max-width:min(1400px, 100%); max-height:100%;
   animation:pop .3s var(--ease) both;
 }
-.lightbox-inner img{
+.lightbox-inner img,
+.lightbox-inner video{
   max-width:100%; max-height:78vh; width:auto; height:auto;
   object-fit:contain; border-radius:10px;
   border:1px solid var(--line-2);
   box-shadow:0 40px 90px -40px #000;
 }
+.lightbox-inner video{ width:min(1100px, 100%); background:#000; cursor:default; }
 .lightbox-inner figcaption{
   font-size:.86rem; color:var(--muted); text-align:center; max-width:80ch; margin-inline:auto;
 }
@@ -397,7 +411,8 @@ code{
 .proj-wide{ grid-column:1 / -1; }
 
 .proj-shots{ display:grid; grid-template-columns:1fr; gap:1px; background:var(--line); }
-.proj-wide .proj-shots{ grid-template-columns:repeat(3, 1fr); }
+.shots-2{ grid-template-columns:repeat(2, 1fr); }
+.shots-3{ grid-template-columns:repeat(3, 1fr); }
 
 .proj-body{
   display:flex; flex-direction:column; align-items:flex-start; gap:.7rem;
@@ -535,8 +550,8 @@ code{
 }
 
 @media (max-width: 640px){
-  /* three across becomes ~110px wide on a phone — unreadable, so stack them */
-  .proj-wide .proj-shots{ grid-template-columns:1fr; }
+  /* multi-column thumbnails drop to ~110px on a phone — unreadable, so stack */
+  .shots-2, .shots-3{ grid-template-columns:1fr; }
 }
 
 @media (max-width: 480px){

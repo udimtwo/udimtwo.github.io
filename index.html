@@ -16,7 +16,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <!-- ?v= is a cache buster: bump it whenever style.css or main.js changes, so returning
      visitors can't run stale CSS/JS against fresh HTML. See README. -->
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=12">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
 </head>
 <body>
@@ -114,9 +114,34 @@
 
     <div class="proj-grid">
 
-      <!-- Launch! -->
+      <!-- Run A Freezeria! -->
       <article class="proj proj-wide reveal">
-        <div class="proj-shots">
+        <div class="proj-shots shots-2">
+          <button class="shot-btn is-video" data-video="media/freezeria-trailer.mp4" aria-label="Play the Run A Freezeria! trailer">
+            <img src="media/freezeria-title.jpg" width="637" height="356" loading="lazy" decoding="async"
+                 alt="Run A Freezeria! title art — a pink and white ice cream shop on a tropical beach beneath the game's logo.">
+          </button>
+          <button class="shot-btn" data-full="media/freezeria-chef.jpg" aria-label="Enlarge artwork: Run A Freezeria!">
+            <img src="media/freezeria-chef.jpg" width="638" height="356" loading="lazy" decoding="async"
+                 alt="Run A Freezeria! artwork — a chef holds out a large milkshake on a plate while two customers react behind her.">
+          </button>
+        </div>
+        <div class="proj-body">
+          <span class="card-kind">Roblox game</span>
+          <h3>Run A Freezeria!</h3>
+          <p class="proj-lede">
+            Run your own freezeria — take orders, build the desserts, and grow the shop.
+          </p>
+          <a class="btn btn-outline btn-sm" href="https://www.roblox.com/games/126461098865113/Run-A-Freezeria" target="_blank" rel="noopener">
+            Play Run A Freezeria!
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- Launch! -->
+      <article class="proj reveal">
+        <div class="proj-shots shots-3">
           <button class="shot-btn" data-full="media/launch-gameplay.jpg" aria-label="Enlarge screenshot: Launch! gameplay">
             <img src="media/launch-gameplay.jpg" width="1600" height="1093" loading="lazy" decoding="async"
                  alt="Launch! gameplay — the player rockets over a green castle landscape while five enemy types hang in the air ahead: a parachute rider, a life-ring, a rocket rider, a plane and a hammer.">
@@ -419,14 +444,17 @@
 <!-- Lightbox -->
 <div class="lightbox" id="lightbox" hidden>
   <button class="lightbox-close" id="lightboxClose" aria-label="Close image">&times;</button>
-  <figure class="lightbox-inner" role="dialog" aria-modal="true" aria-label="Enlarged screenshot">
-    <img id="lightboxImg" src="" alt="">
+  <figure class="lightbox-inner" role="dialog" aria-modal="true" aria-label="Enlarged screenshot or trailer">
+    <!-- no src="" here: an empty src makes the browser refetch the page URL -->
+    <img id="lightboxImg" alt="">
+    <!-- preload="none": the trailer is 14 MB and must cost nothing until played -->
+    <video id="lightboxVideo" controls playsinline preload="none" hidden></video>
     <figcaption id="lightboxCap"></figcaption>
   </figure>
 </div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="main.js?v=11"></script>
+<script src="main.js?v=12"></script>
 </body>
 </html>
