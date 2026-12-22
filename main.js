@@ -104,7 +104,7 @@ function tick() {
     d.classList.toggle('awake', awake);
     d.classList.toggle('asleep', !awake);
   }
-  $('#tzState').textContent = awake ? '· usually reachable' : '· probably asleep';
+  $('#tzState').textContent = awake ? '· usually reachable' : '· outside usual hours';
   $('#tzChip').title = `My local time — Pacific Time (${TZ})`;
 }
 tick();
