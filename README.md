@@ -8,7 +8,7 @@ Static site, no build step and no dependencies. Three files do everything:
 |---|---|
 | `index.html` | All content and structure |
 | `style.css` | Design system, layout, responsive rules |
-| `main.js` | Hero canvas, screenshot lightbox, PST clock |
+| `main.js` | Hero canvas, screenshot lightbox, Discord copy button, local time clock |
 
 ## Run it locally
 
@@ -37,8 +37,8 @@ running **new HTML against old CSS/JS**, which silently breaks whatever you just
 changed. So both are linked with a `?v=` query in `index.html`:
 
 ```html
-<link rel="stylesheet" href="style.css?v=3">
-<script src="main.js?v=3"></script>
+<link rel="stylesheet" href="style.css?v=14">
+<script src="main.js?v=14"></script>
 ```
 
 Increment both numbers whenever you change either file. Changing the query makes it
@@ -52,8 +52,14 @@ a new URL, so browsers must refetch. Editing only `index.html` needs no bump.
   automatically. The "usually reachable" window is 09:00–24:00 local, set in the
   `tick()` function in `main.js`.
 - **Adding a project** — copy an `<article class="proj">` block in the `#work`
-  section of `index.html`.
+  section of `index.html`. Small ones go in `.mini-grid`.
+- **Credits** — name anyone else who worked on a game on its card, and say which part was
+  shared.
+- **Images** — each picture has two WebP files in `media/`: `name-sm.webp` (640×360, on the
+  card) and `name.webp` (up to 1600 px wide, opened by tapping).
 - **Link preview** — `media/og.jpg` (1200×630) is what Discord and other sites show when
-  the link is pasted.
-- **Visit counts** — the figures on the cards are rounded down from Roblox, last checked
-  December 2026. Only link a game while its Roblox page opens for logged-out visitors.
+  the link is pasted. Discord keeps old previews, so bump the `?v=` on `og:image` in
+  `index.html` when the picture changes.
+- **Visit counts** — the figures on the cards, in the hero, in the page description and on
+  `og.jpg` are rounded down from Roblox, last checked Dec 22, 2026. Only link a game while
+  its Roblox page opens for logged-out visitors.

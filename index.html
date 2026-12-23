@@ -3,27 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>UDimTwo — Roblox Scripter</title>
-<meta name="description" content="UDimTwo (Ryan) — Roblox scripter. Custom physics, data and saving, multiplayer, monetization. Available for commissions.">
+<title>UDimTwo | Roblox scripter for hire</title>
+<meta name="description" content="Roblox scripter open to commissions. Co-developer of Launch! (2.4M+ visits). Physics, saving, multiplayer, combat and shops, from scratch or in your existing game. Discord: udimtwo">
 <link rel="canonical" href="https://udimtwo.github.io/">
 <meta name="theme-color" content="#05060a">
 
 <meta property="og:type" content="website">
-<meta property="og:title" content="UDimTwo — Roblox Scripter">
-<meta property="og:description" content="Custom physics, data and saving, multiplayer, and monetization for Roblox games. Available for commissions.">
+<meta property="og:site_name" content="UDimTwo">
+<meta property="og:title" content="UDimTwo | Roblox scripter for hire">
+<meta property="og:description" content="Co-developer of Launch! (2.4M+ visits). Physics, saving, multiplayer, combat and shops, from scratch or in your existing game. Discord: udimtwo">
 <meta property="og:url" content="https://udimtwo.github.io/">
-<meta property="og:image" content="https://udimtwo.github.io/media/og.jpg">
+<!-- ?v= makes Discord fetch a new preview image: bump it whenever og.jpg changes -->
+<meta property="og:image" content="https://udimtwo.github.io/media/og.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="UDimTwo, Roblox scripter, beside gameplay from Launch!">
+<meta property="og:image:alt" content="UDimTwo, Roblox scripter for hire, beside artwork from Launch!">
 <meta name="twitter:card" content="summary_large_image">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<!-- Fonts load without blocking the page: text shows in a system font first. -->
+<link rel="stylesheet" media="print" onload="this.media='all'"
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap">
 <!-- ?v= is a cache buster: bump it whenever style.css or main.js changes, so returning
      visitors can't run stale CSS/JS against fresh HTML. See README. -->
-<link rel="stylesheet" href="style.css?v=13">
+<link rel="stylesheet" href="style.css?v=14">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
 </head>
 <body>
@@ -43,19 +47,8 @@
 
   <nav class="nav-links" aria-label="Primary">
     <a href="#work" data-nav>Work</a>
-    <a href="#contact" data-nav>Contact</a>
+    <a href="#contact" class="nav-hire" data-nav>Hire me</a>
   </nav>
-
-  <div class="nav-right">
-    <div class="tz-chip" id="tzChip" title="My local time — Pacific Time">
-      <span class="tz-dot" id="tzDot"></span>
-      <span class="tz-label">PST</span>
-      <span class="tz-time" id="tzTime">--:--</span>
-    </div>
-    <button class="btn btn-sm btn-ghost" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">
-      <span></span><span></span>
-    </button>
-  </div>
 </header>
 
 <main id="main">
@@ -66,49 +59,83 @@
   <div class="hero-vignette" aria-hidden="true"></div>
 
   <div class="wrap hero-inner">
-    <p class="eyebrow reveal">
-      <span class="pulse"></span> Roblox Scripter &middot; PST
-    </p>
+    <div class="hero-text">
+      <p class="eyebrow"><span class="pulse"></span> Open to commissions</p>
 
-    <h1 class="hero-title reveal" data-delay="1">
-      <span class="line">UDim<span class="grad">Two</span></span>
-    </h1>
+      <h1 class="hero-title">
+        UDim<span class="grad">Two</span>
+        <span class="hero-role">Roblox scripter</span>
+      </h1>
 
-    <p class="hero-sub reveal" data-delay="2">
-      I build the systems behind Roblox games: custom physics, data and saving, multiplayer,
-      and monetization. I can start from scratch or pick up an existing codebase.
-    </p>
+      <p class="hero-sub">
+        I script the systems behind Roblox games: physics, saving, multiplayer, combat and shops.
+        I can start from scratch or work in the game you already have.
+      </p>
 
-    <div class="hero-cta reveal" data-delay="3">
-      <a class="btn btn-primary" href="#work">
-        See my work
-        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </a>
-      <button class="btn btn-outline copy-btn" data-copy="udimtwo">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.3.6a18 18 0 0 1 4.3 1.4c-2-1.2-4-1.7-6-1.7a13.4 13.4 0 0 0-6 1.7 18 18 0 0 1 4.4-1.4L11.5 3a19.8 19.8 0 0 0-4.9 1.4C3.5 9 2.7 13.5 3.1 18a20 20 0 0 0 6 3l1.2-1.7c-1-.4-2-.9-2.8-1.5l.6-.5a14.2 14.2 0 0 0 12 0l.6.5c-.9.6-1.8 1.1-2.8 1.5l1.2 1.7a20 20 0 0 0 6-3c.5-5.2-.8-9.7-3.8-13.6ZM9.3 15.3c-1.2 0-2.1-1.1-2.1-2.4 0-1.3 1-2.4 2.1-2.4 1.2 0 2.2 1.1 2.2 2.4 0 1.3-1 2.4-2.2 2.4Zm5.4 0c-1.2 0-2.1-1.1-2.1-2.4 0-1.3.9-2.4 2.1-2.4 1.2 0 2.2 1.1 2.2 2.4 0 1.3-1 2.4-2.2 2.4Z"/></svg>
-        <span class="copy-label">udimtwo</span>
-      </button>
+      <div class="hero-cta">
+        <button class="btn btn-primary copy-btn" data-copy="udimtwo">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.3.6a18 18 0 0 1 4.3 1.4c-2-1.2-4-1.7-6-1.7a13.4 13.4 0 0 0-6 1.7 18 18 0 0 1 4.4-1.4L11.5 3a19.8 19.8 0 0 0-4.9 1.4C3.5 9 2.7 13.5 3.1 18a20 20 0 0 0 6 3l1.2-1.7c-1-.4-2-.9-2.8-1.5l.6-.5a14.2 14.2 0 0 0 12 0l.6.5c-.9.6-1.8 1.1-2.8 1.5l1.2 1.7a20 20 0 0 0 6-3c.5-5.2-.8-9.7-3.8-13.6ZM9.3 15.3c-1.2 0-2.1-1.1-2.1-2.4 0-1.3 1-2.4 2.1-2.4 1.2 0 2.2 1.1 2.2 2.4 0 1.3-1 2.4-2.2 2.4Zm5.4 0c-1.2 0-2.1-1.1-2.1-2.4 0-1.3.9-2.4 2.1-2.4 1.2 0 2.2 1.1 2.2 2.4 0 1.3-1 2.4-2.2 2.4Z"/></svg>
+          <span class="copy-label">Copy my Discord: udimtwo</span>
+        </button>
+        <a class="btn btn-outline" href="#work">See my work</a>
+      </div>
+
+      <!-- Rounded down from Roblox's public counts, last checked Dec 22, 2026. -->
+      <dl class="facts">
+        <div><dt>Launch!, co-developed</dt><dd>2.4M+ visits</dd></div>
+        <div><dt>TRUST or STEAL, client work</dt><dd>1.4M+ visits</dd></div>
+      </dl>
     </div>
-  </div>
 
-  <div class="scroll-hint" aria-hidden="true"><span></span></div>
+    <a class="hero-shot" href="https://www.roblox.com/games/92546724840766/Launch" target="_blank" rel="noopener">
+      <img src="media/launch-art.webp" width="768" height="432" fetchpriority="high"
+           alt="Launch! artwork: Roblox characters flying out of a cannon with planes, balloons and a flying carpet.">
+      <span class="hero-shot-cap">Play Launch! on Roblox <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    </a>
+  </div>
 </section>
 
-<!-- ───────────────────────── MARQUEE ───────────────────────── -->
-<div class="marquee" aria-hidden="true">
-  <div class="marquee-track">
-    <span>Custom Physics</span><i>◆</i><span>ProfileStore</span><i>◆</i><span>Cross-Server Matchmaking</span><i>◆</i>
-    <span>Voxel Destruction</span><i>◆</i><span>World Streaming</span><i>◆</i><span>ELO Ranking</span><i>◆</i>
-    <span>Live-Ops</span><i>◆</i><span>Analytics Funnels</span><i>◆</i><span>Prestige Economies</span><i>◆</i>
-    <span>State Machines</span><i>◆</i><span>Object Pooling</span><i>◆</i><span>Monetization</span><i>◆</i>
+<!-- ───────────────────────── SERVICES ───────────────────────── -->
+<section class="section section-alt" id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-index">Services</span>
+      <h2>What I can script for you</h2>
+    </div>
+    <ul class="svc-grid reveal">
+      <li class="svc">
+        <h3>Movement and physics</h3>
+        <p>Custom character controllers, flight and momentum.</p>
+        <span class="svc-proof">Seen in Launch!, Momentum Movement</span>
+      </li>
+      <li class="svc">
+        <h3>Saving and player data</h3>
+        <p>Progress that survives crashes, server hops and updates.</p>
+        <span class="svc-proof">Seen in Launch!, Run A Freezeria!</span>
+      </li>
+      <li class="svc">
+        <h3>Multiplayer</h3>
+        <p>Matchmaking, ranked modes, parties and cross-server play.</p>
+        <span class="svc-proof">Seen in Launch!, Zombie Horde, Disc Soccer!</span>
+      </li>
+      <li class="svc">
+        <h3>Combat and enemies</h3>
+        <p>Guns, melee, waves and bosses, with hits checked on the server.</p>
+        <span class="svc-proof">Seen in Survive the Zombie Horde</span>
+      </li>
+      <li class="svc">
+        <h3>Shops and progression</h3>
+        <p>Game passes, upgrades, daily rewards, codes and season passes.</p>
+        <span class="svc-proof">Seen in Disc Soccer!, Zombie Horde</span>
+      </li>
+      <li class="svc">
+        <h3>Work on existing games</h3>
+        <p>New features and fixes in code someone else wrote.</p>
+        <span class="svc-proof">Seen in TRUST or STEAL</span>
+      </li>
+    </ul>
   </div>
-  <div class="marquee-track" aria-hidden="true">
-    <span>Custom Physics</span><i>◆</i><span>ProfileStore</span><i>◆</i><span>Cross-Server Matchmaking</span><i>◆</i>
-    <span>Voxel Destruction</span><i>◆</i><span>World Streaming</span><i>◆</i><span>ELO Ranking</span><i>◆</i>
-    <span>Live-Ops</span><i>◆</i><span>Analytics Funnels</span><i>◆</i><span>Prestige Economies</span><i>◆</i>
-    <span>State Machines</span><i>◆</i><span>Object Pooling</span><i>◆</i><span>Monetization</span><i>◆</i>
-  </div>
-</div>
+</section>
 
 <!-- ───────────────────────── WORK ───────────────────────── -->
 <section class="section" id="work">
@@ -124,35 +151,39 @@
       <!-- Launch! -->
       <article class="proj proj-wide reveal">
         <div class="proj-shots shots-3">
-          <button class="shot-btn" data-full="media/launch-gameplay.jpg" aria-label="Enlarge screenshot: Launch! gameplay">
-            <img src="media/launch-gameplay.jpg" width="1600" height="1093" loading="lazy" decoding="async"
-                 alt="Launch! gameplay — the player rockets over a green castle landscape while five enemy types hang in the air ahead: a parachute rider, a life-ring, a rocket rider, a plane and a hammer.">
+          <button class="shot-btn" data-full="media/launch-gameplay.webp" aria-label="Enlarge screenshot: Launch! gameplay">
+            <img src="media/launch-gameplay-sm.webp" width="640" height="360" loading="lazy" decoding="async"
+                 alt="Launch! gameplay: the player flies over a green castle map while enemies with parachutes, a life ring and a plane hang in the air ahead.">
           </button>
-          <button class="shot-btn" data-full="media/launch-storm.jpg" aria-label="Enlarge screenshot: Launch! storm biome">
-            <img src="media/launch-storm.jpg" width="1600" height="1090" loading="lazy" decoding="async"
-                 alt="Launch! gameplay in a dark storm biome above an ocean of pirate ships, with enemies suspended in the air ahead.">
+          <button class="shot-btn" data-full="media/launch-storm.webp" aria-label="Enlarge screenshot: Launch! storm map">
+            <img src="media/launch-storm-sm.webp" width="640" height="360" loading="lazy" decoding="async"
+                 alt="Launch! gameplay in a dark storm map above an ocean of pirate ships.">
           </button>
-          <button class="shot-btn" data-full="media/launch-upgrades.jpg" aria-label="Enlarge screenshot: Launch! upgrades menu">
-            <img src="media/launch-upgrades.jpg" width="1600" height="1093" loading="lazy" decoding="async"
-                 alt="Launch! player upgrades menu — a grid of upgrade tiles with levels out of 50, a detail panel, and a sidebar with Player Upgrades, Enemy Upgrades and a locked Ascension Tree.">
+          <button class="shot-btn" data-full="media/launch-upgrades.webp" aria-label="Enlarge screenshot: Launch! upgrades menu">
+            <img src="media/launch-upgrades-sm.webp" width="640" height="360" loading="lazy" decoding="async"
+                 alt="Launch! upgrades menu: a grid of player upgrades beside a panel for buying Bounce Height.">
           </button>
         </div>
         <div class="proj-body">
-          <span class="card-kind">Roblox game &middot; 2.4M+ visits</span>
+          <span class="card-kind">2.4M+ visits &middot; Co-developed</span>
           <h3>Launch!</h3>
-          <p class="proj-lede">
-            You get shot out of a cannon and everything after is momentum. Slam to turn height
-            into speed, take enemies' rockets and planes, break through walls into the next biome.
-          </p>
+          <p class="proj-lede">You get shot out of a cannon, and everything after that is momentum: slam to turn height into speed, ride enemies' rockets and planes, and smash through walls into the next map.</p>
           <ul class="spec spec-grid">
-            <li>Custom physics — per-map gravity, friction, bounce, speed caps</li>
-            <li>Treadmill world streaming, four pooled chunks, biomes swapped mid-run</li>
-            <li>Ten movement states on one dispatcher</li>
-            <li>Voxel destruction with an object cache</li>
-            <li>Cross-server ranked duels — MemoryStore, MessagingService, medal-based ELO</li>
-            <li>Server-authoritative saving — schema migration, <code>UpdateAsync</code>
-                merge-on-save, <code>BindToClose</code> flushing</li>
+            <li>Custom flight physics, tuned separately for each map</li>
+            <li>Ranked duels that match players across servers</li>
+            <li>Player saving that carries old saves forward when the game updates</li>
+            <li>A world that streams in as you fly</li>
           </ul>
+          <p class="credit"><b>Credits:</b> made with <a href="https://www.roblox.com/users/540908471/profile" target="_blank" rel="noopener">bloxypies</a>. I wrote most of the physics and saving, and the ranked duels. The breakable walls, map transitions, enemies and shop screens are shared work.</p>
+          <details class="tech">
+            <summary>Technical details</summary>
+            <ul class="spec">
+              <li>Ten movement states run by one state machine</li>
+              <li>World built from four recycled chunks, so long runs stay cheap</li>
+              <li>Duel queue on MemoryStore and MessagingService, matched by medals</li>
+              <li>Saves use <code>UpdateAsync</code> with data migrations and a <code>BindToClose</code> flush</li>
+            </ul>
+          </details>
           <a class="btn btn-outline btn-sm" href="https://www.roblox.com/games/92546724840766/Launch" target="_blank" rel="noopener">
             Play Launch!
             <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -160,79 +191,33 @@
         </div>
       </article>
 
-      <!-- Current contract. Under NDA: never add the game's name, client, stats, link or media. -->
-      <article class="proj proj-wide reveal">
-        <div class="proj-body">
-          <span class="card-kind">Current contract &middot; Under NDA</span>
-          <h3>Licensed racing game</h3>
-          <p class="proj-lede">
-            Systems and live-ops work on an existing codebase. I can't share the name or
-            footage, but the work covers:
-          </p>
-          <ul class="spec spec-grid">
-            <li>Matchmaking</li>
-            <li>Ranked play</li>
-            <li>Leaderboards</li>
-            <li>Player data migration that keeps existing progress</li>
-          </ul>
-        </div>
-      </article>
-
-      <!-- Run A Freezeria! -->
-      <article class="proj reveal">
-        <div class="proj-shots shots-2">
-          <button class="shot-btn is-video" data-video="media/freezeria-trailer.mp4" aria-label="Play the Run A Freezeria! trailer">
-            <img src="media/freezeria-title.jpg" width="637" height="356" loading="lazy" decoding="async"
-                 alt="Run A Freezeria! title art — a pink and white ice cream shop on a tropical beach beneath the game's logo.">
-          </button>
-          <button class="shot-btn" data-full="media/freezeria-chef.jpg" aria-label="Enlarge artwork: Run A Freezeria!">
-            <img src="media/freezeria-chef.jpg" width="638" height="356" loading="lazy" decoding="async"
-                 alt="Run A Freezeria! artwork — a chef holds out a large milkshake on a plate while two customers react behind her.">
-          </button>
-        </div>
-        <div class="proj-body">
-          <span class="card-kind">Roblox game &middot; Co-scripted</span>
-          <h3>Run A Freezeria!</h3>
-          <p class="proj-lede">
-            Run your own freezeria — take orders, build the desserts, and grow the shop.
-            Some of the systems I scripted:
-          </p>
-          <ul class="spec">
-            <li>Player data with session locking, plus mid-day saves that restore a
-                half-built order</li>
-            <li>Customer queue with arrivals paced to how busy each station is, and orders
-                that adapt to what the player has unlocked</li>
-            <li>Order grading — a score per station, tips, and an animated results scene</li>
-            <li>Rotating hat shop with server-side stock, purchases and equipping</li>
-            <li>Upgrades, badges, promo codes, friend referrals and playtime rewards</li>
-            <li>Analytics funnels and gamepad support</li>
-          </ul>
-        </div>
-      </article>
-
       <!-- TRUST or STEAL (formerly Split or Steal) -->
       <article class="proj reveal">
         <div class="proj-shots">
-          <button class="shot-btn" data-full="media/split-or-steal.jpg" aria-label="Enlarge artwork: TRUST or STEAL">
-            <img src="media/split-or-steal.jpg" width="635" height="356" loading="lazy" decoding="async"
-                 alt="Split or Steal artwork — a crying Roblox character behind a wooden sign reading SPLIT STEAL, with a green and a red button below it and stacks of gold bars behind.">
+          <button class="shot-btn" data-full="media/trust-or-steal.webp" aria-label="Enlarge artwork: TRUST or STEAL">
+            <img src="media/trust-or-steal-sm.webp" width="640" height="360" loading="lazy" decoding="async"
+                 alt="TRUST or STEAL artwork: two Roblox characters pull on the same stack of cash under the word STEAL.">
           </button>
         </div>
         <div class="proj-body">
-          <span class="card-kind">Contract work &middot; Game with 1.4M+ visits</span>
+          <span class="card-kind">Client work &middot; Game with 1.4M+ visits</span>
           <h3>TRUST or STEAL</h3>
-          <p class="proj-lede">
-            Systems added to a live game's existing codebase. Formerly named Split or Steal.
-          </p>
+          <p class="proj-lede">I joined a live game and added features to its existing code. It was called Split or Steal at the time.</p>
           <ul class="spec">
-            <li>AI opponent — reads the pot on a log scale (250 → 25M) and quick chat, bluffs
-                less often than it tells the truth, and locks in on a fixed delay so timing
-                doesn't leak the choice</li>
-            <li>Playtime rewards — client counts down locally, server revalidates unlock time
-                and prior claims on every request</li>
-            <li>Server-tracked tutorial that persists across sessions</li>
-            <li>A new collectable chair end-to-end — model, config, index, reward hookup</li>
+            <li>AI opponent, so solo players always have a match</li>
+            <li>Playtime rewards, with every claim checked on the server</li>
+            <li>A tutorial that remembers where each player got to</li>
+            <li>A new collectable chair, from model to rewards</li>
           </ul>
+          <p class="credit"><b>Credits:</b> the game belongs to MoneyGameZ. My part is the features listed here.</p>
+          <details class="tech">
+            <summary>Technical details</summary>
+            <ul class="spec">
+              <li>The AI gets greedier as the prize grows, on a log scale from 250 to 25M</li>
+              <li>It reacts to quick chat, and bluffs less often than it tells the truth</li>
+              <li>Its thinking time is random and separate from its choice, so timing gives nothing away</li>
+            </ul>
+          </details>
           <a class="btn btn-outline btn-sm" href="https://www.roblox.com/games/138156130371107/TRUST-or-STEAL" target="_blank" rel="noopener">
             Play TRUST or STEAL
             <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -240,163 +225,213 @@
         </div>
       </article>
 
-      <!-- Bid For Roblox Games -->
+      <!-- Survive the Zombie Horde -->
       <article class="proj reveal">
         <div class="proj-shots">
-          <button class="shot-btn" data-full="media/bid.jpg" aria-label="Enlarge artwork: Bid For Roblox Games">
-            <img src="media/bid.jpg" width="767" height="430" loading="lazy" decoding="async"
-                 alt="Bid For Roblox Games artwork — two Roblox characters sit at a table with price tags of $67 and $20 above them, facing cards for Adopt Me, Blox Fruits and Brookhaven.">
+          <button class="shot-btn" data-full="media/zombie-art.webp" aria-label="Enlarge artwork: Survive the Zombie Horde">
+            <img src="media/zombie-art-sm.webp" width="640" height="360" loading="lazy" decoding="async"
+                 alt="Survive the Zombie Horde artwork: a scared Roblox character with a rifle hides behind a wall as zombies climb out of the rooftop.">
           </button>
         </div>
         <div class="proj-body">
-          <span class="card-kind">Roblox game</span>
-          <h3>Bid For Roblox Games</h3>
-          <p class="proj-lede">
-            A fantasy draft where two players bid in-game currency to build rosters from 176
-            real Roblox experiences, scored on live player counts.
-          </p>
+          <span class="card-kind">75K+ visits &middot; My own game</span>
+          <h3>Survive the Zombie Horde</h3>
+          <p class="proj-lede">Co-op survival for up to five players. Hold a rooftop against endless waves, with a boss every ten waves.</p>
           <ul class="spec">
-            <li>Concurrent matches in one server — an independent session object per table,
-                each running its own state machine</li>
-            <li>Server-authoritative auction — bidding, turn order, budget and roster
-                validation, anti-stall rules so every seat ends with a full roster</li>
-            <li>176 experiences scored on live CCU, with a verification script checking every
-                place, icon and CCU record against Roblox web APIs</li>
-            <li>~25 screens on one shared theming module — draft board, crate opening, results
-                show, store, inventory</li>
+            <li>Guns, melee, turrets and traps, with every hit decided by the server</li>
+            <li>14 kinds of zombie, 6 bosses and 6 player classes</li>
+            <li>A lobby that sends each party to its own private server</li>
+            <li>Friends can join a run already in progress</li>
           </ul>
+          <details class="tech">
+            <summary>Technical details</summary>
+            <ul class="spec">
+              <li>Lobby and arena are separate places, linked by reserved servers</li>
+              <li>Join codes and live runs are shared through MemoryStore</li>
+              <li>Session-locked saves, safe while players hop between places</li>
+              <li>All-time and weekly leaderboards on OrderedDataStore</li>
+            </ul>
+          </details>
+          <a class="btn btn-outline btn-sm" href="https://www.roblox.com/games/134453314723872/Survive-the-Zombie-Horde" target="_blank" rel="noopener">
+            Play Survive the Zombie Horde
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
         </div>
       </article>
 
-      <!-- Idle Breakout -->
+      <!-- Run A Freezeria! -->
       <article class="proj reveal">
         <div class="proj-shots">
-          <button class="shot-btn" data-full="media/idle-breakout.png" aria-label="Enlarge screenshot: Idle Breakout">
-            <img src="media/idle-breakout.png" width="1692" height="1152" loading="lazy" decoding="async"
-                 alt="Idle Breakout — a pixel-art board of coloured blocks labelled with health multipliers above an arena of roughly ninety bouncing balls, with a Welcome Back offline-earnings panel.">
+          <button class="shot-btn is-video" data-video="media/freezeria-trailer.mp4" aria-label="Play the Run A Freezeria! trailer">
+            <img src="media/freezeria-title-sm.webp" width="640" height="360" loading="lazy" decoding="async"
+                 alt="Run A Freezeria! title art: a pink and white ice cream shop on a tropical beach.">
           </button>
         </div>
         <div class="proj-body">
-          <span class="card-kind">Roblox game</span>
-          <h3>Idle Breakout</h3>
-          <p class="proj-lede">
-            A recreation of the Coolmath Games idle classic, built entirely in Roblox's 2D GUI
-            layer — no parts, no character, no imported art.
-          </p>
+          <span class="card-kind">Co-scripted</span>
+          <h3>Run A Freezeria!</h3>
+          <p class="proj-lede">Take orders, build the desserts and grow your own ice cream shop. Tap the picture for the trailer.</p>
           <ul class="spec">
-            <li>Instance-free simulation — fixed timestep, circle-vs-AABB, grid broadphase</li>
-            <li>Pooled rendering, flat cost at any ball count</li>
-            <li>Seven ball types and thirteen level layouts held as data</li>
-            <li>Server-authoritative purchases, economy invariant asserted at load</li>
+            <li>Customers who arrive faster or slower depending on how busy you are</li>
+            <li>Order grading with a score for each station, plus tips</li>
+            <li>Saving that can restore a half-made order</li>
+            <li>Hat shop, upgrades, promo codes and friend referrals</li>
           </ul>
+          <p class="credit"><b>Credits:</b> scripted with <a href="https://www.roblox.com/users/540908471/profile" target="_blank" rel="noopener">bloxypies</a>. The badges, the results scene and parts of the hat shop are shared work.</p>
+          <details class="tech">
+            <summary>Technical details</summary>
+            <ul class="spec">
+              <li>Session-locked saves, so two servers can never write the same player</li>
+              <li>Hat stock, purchases and equipping all decided by the server</li>
+              <li>Analytics funnels and gamepad support</li>
+            </ul>
+          </details>
         </div>
       </article>
 
-      <!-- Flight -->
+      <!-- Disc Soccer! -->
       <article class="proj reveal">
         <div class="proj-shots">
-          <button class="shot-btn" data-full="media/flight.jpg" aria-label="Enlarge screenshot: Flight">
-            <img src="media/flight.jpg" width="1600" height="855" loading="lazy" decoding="async"
-                 alt="Flight gameplay — the player flies between tall grey towers trimmed with cyan, pink and yellow neon above a lit street grid, with speed and altitude readouts.">
+          <button class="shot-btn" data-full="media/disc-soccer.webp" aria-label="Enlarge artwork: Disc Soccer!">
+            <img src="media/disc-soccer-sm.webp" width="640" height="360" loading="lazy" decoding="async"
+                 alt="Disc Soccer! artwork: silver and gold discs on a floodlit pitch, with an arrow showing a shot towards the ball.">
+          </button>
+        </div>
+        <div class="proj-body">
+          <span class="card-kind">5,700+ visits &middot; My own game</span>
+          <h3>Disc Soccer!</h3>
+          <p class="proj-lede">Turn-based soccer: drag back, aim and flick your discs to score. Made for phone and PC.</p>
+          <ul class="spec">
+            <li>Online matches, with matchmaking across servers</li>
+            <li>Ranked seasons, cups and a season pass</li>
+            <li>Chests, daily quests and 19 teams to unlock</li>
+            <li>Friendly matches against anyone in your server</li>
+          </ul>
+          <details class="tech">
+            <summary>Technical details</summary>
+            <ul class="spec">
+              <li>The same fixed-step physics runs on server and client, so everyone sees the same shot</li>
+              <li>The server decides every match; your own shot is predicted so it feels instant</li>
+              <li>Matchmaking can move a player to another server to find an opponent</li>
+            </ul>
+          </details>
+          <a class="btn btn-outline btn-sm" href="https://www.roblox.com/games/105094114482435/Disc-Soccer" target="_blank" rel="noopener">
+            Play Disc Soccer!
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- Current contract. Under NDA: never add the game's name, client, stats, link or media. -->
+      <article class="proj proj-wide proj-nda reveal">
+        <div class="proj-body">
+          <span class="card-kind">Current contract &middot; Under NDA</span>
+          <h3>Licensed racing game</h3>
+          <p class="proj-lede">Systems and live-ops on an existing codebase: matchmaking, ranked play, leaderboards,
+            and moving player data without losing progress. I can't share the name or footage.</p>
+        </div>
+      </article>
+
+    </div>
+
+    <h3 class="sub-head reveal">Smaller builds</h3>
+    <div class="mini-grid">
+
+      <article class="proj proj-mini reveal">
+        <div class="proj-shots">
+          <button class="shot-btn" data-full="media/movement.webp" aria-label="Enlarge image: Momentum Movement">
+            <img src="media/movement-sm.webp" width="640" height="360" loading="lazy" decoding="async"
+                 alt="The movement test place: a character on a green baseplate beside grey ramps.">
+          </button>
+        </div>
+        <div class="proj-body">
+          <span class="card-kind">Movement system</span>
+          <h3>Momentum Movement</h3>
+          <p class="proj-lede">First-person movement with air strafing, slides and slopes, on physics that replace the default Roblox character.</p>
+          <a class="btn btn-outline btn-sm" href="https://www.roblox.com/games/115827296371939/Rivals-Movement-System" target="_blank" rel="noopener">
+            Try it
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <article class="proj proj-mini reveal">
+        <div class="proj-shots">
+          <button class="shot-btn" data-full="media/flight.webp" aria-label="Enlarge image: Flight">
+            <img src="media/flight-sm.webp" width="640" height="360" loading="lazy" decoding="async"
+                 alt="Flight gameplay: tall towers with neon trim above a lit street grid.">
           </button>
         </div>
         <div class="proj-body">
           <span class="card-kind">Prototype</span>
           <h3>Flight</h3>
-          <p class="proj-lede">
-            You are the aircraft, not a vehicle. Six-axis character flight over a procedural
-            neon city.
-          </p>
-          <ul class="spec">
-            <li>Custom flight controller — hold-to-fly, hovering, bank-to-turn, afterburner,
-                speed-scaled lateral thrust</li>
-            <li>Camera reads attitude directly while an <code>AlignOrientation</code> constraint
-                chases it on the rigid body, so collisions stay physical</li>
-            <li>Procedural city — 196 towers from a seeded RNG, height falloff, neon trim</li>
-            <li>Chase camera — occlusion raycasting, speed-scaled FOV, scroll zoom</li>
-          </ul>
+          <p class="proj-lede">Free flight over a neon city: hover, bank into turns, and hit the afterburner.</p>
           <a class="btn btn-outline btn-sm" href="https://www.roblox.com/games/71453215845368/Flight" target="_blank" rel="noopener">
-            Try Flight
+            Try it
             <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
         </div>
       </article>
 
-      <!-- Momentum Movement -->
-      <article class="proj reveal">
+      <article class="proj proj-mini reveal">
         <div class="proj-shots">
-          <button class="shot-btn" data-full="media/movement.jpg" aria-label="Enlarge screenshot: Momentum Movement test place">
-            <img src="media/movement.jpg" width="1600" height="975" loading="lazy" decoding="async"
-                 alt="The movement system's test place — a character on a green baseplate beside stepped grey ramps used for slope traversal testing.">
-          </button>
-        </div>
-        <div class="proj-body">
-          <span class="card-kind">System</span>
-          <h3>Momentum Movement</h3>
-          <p class="proj-lede">
-            A first-person controller that replaces Roblox's Humanoid physics entirely to get
-            momentum-based FPS movement.
-          </p>
-          <ul class="spec">
-            <li>Humanoid disabled, physics rebuilt — custom gravity, single-box collider,
-                P-controller hover for ground contact and slopes</li>
-            <li>Air strafing, slide chaining, slope acceleration — chains build 22 → ~45 studs/s
-                and converge instead of running away</li>
-            <li>Framerate-independent deceleration — friction and camera springs solved in
-                closed form, identical at 30, 60 and 240 fps</li>
-            <li>First-person camera — speed-scaled FOV, strafe roll, spring-damped landings,
-                with no writes to player aim</li>
-          </ul>
-          <a class="btn btn-outline btn-sm" href="https://www.roblox.com/games/115827296371939/Rivals-Movement-System" target="_blank" rel="noopener">
-            Try the movement
-            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a>
-        </div>
-      </article>
-
-      <!-- +1 Speed Simulator Template -->
-      <article class="proj reveal">
-        <div class="proj-shots">
-          <button class="shot-btn" data-full="media/template-simulator.jpg" aria-label="Enlarge screenshot: +1 Speed Simulator Template">
-            <img src="media/template-simulator.jpg" width="1600" height="1087" loading="lazy" decoding="async"
-                 alt="+1 Speed Simulator Template in-game — rows of win-gated multiplier pads, rebirth and trails buttons, a custom speed input, a timed starter pack offer and a level progress bar.">
+          <button class="shot-btn" data-full="media/template-simulator.webp" aria-label="Enlarge image: +1 Speed Simulator">
+            <img src="media/template-simulator-sm.webp" width="640" height="360" loading="lazy" decoding="async"
+                 alt="The +1 Speed Simulator template in game, with rebirth, trails and speed boosts on screen.">
           </button>
         </div>
         <div class="proj-body">
           <span class="card-kind">Template</span>
-          <h3>+1 Speed Simulator Template</h3>
-          <p class="proj-lede">
-            A complete simulator, built to be reskinned and shipped.
-          </p>
-          <ul class="spec">
-            <li>Levels, rebirth with permanent multipliers, six stacking multiplier sources</li>
-            <li>11-tier upgrade pad shop, five treadmill tiers, seven trails, win pads</li>
-            <li>Speed packs, a Robux multiplier ladder to ×2048, starter pack, stage teleports</li>
-            <li>163 scripts — 25 services, 31 controllers, ProfileStore, documented</li>
-          </ul>
+          <h3>+1 Speed Simulator</h3>
+          <p class="proj-lede">A simulator base to reskin: levels, rebirths, trails, multipliers and a Robux shop.</p>
           <a class="btn btn-outline btn-sm" href="https://www.roblox.com/games/88109608729009/1-Template" target="_blank" rel="noopener">
-            View the template
+            View it
             <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
         </div>
       </article>
 
-      <!-- Keyboard Module -->
-      <article class="proj reveal">
+      <article class="proj proj-mini reveal">
         <div class="proj-shots">
-          <button class="shot-btn" data-full="media/keyboard-module.jpg" aria-label="Enlarge screenshot: Keyboard Module">
-            <img src="media/keyboard-module.jpg" width="1600" height="1085" loading="lazy" decoding="async"
-                 alt="The Keyboard Module test place — the player stands among four large grids of lettered keys rendered as physical parts, in stone, blue, green and red.">
+          <button class="shot-btn" data-full="media/bid.webp" aria-label="Enlarge image: Bid For Roblox Games">
+            <img src="media/bid-sm.webp" width="640" height="360" loading="lazy" decoding="async"
+                 alt="Bid For Roblox Games artwork: two characters at a table with price tags above them and game cards in front.">
+          </button>
+        </div>
+        <div class="proj-body">
+          <span class="card-kind">Game</span>
+          <h3>Bid For Roblox Games</h3>
+          <p class="proj-lede">Two players bid against each other to draft a line-up of real Roblox games.</p>
+        </div>
+      </article>
+
+      <article class="proj proj-mini reveal">
+        <div class="proj-shots">
+          <button class="shot-btn" data-full="media/idle-breakout.webp" aria-label="Enlarge image: Idle Breakout">
+            <img src="media/idle-breakout-sm.webp" width="640" height="360" loading="lazy" decoding="async"
+                 alt="Idle Breakout title art: orange bricks and four coloured balls around the logo.">
+          </button>
+        </div>
+        <div class="proj-body">
+          <span class="card-kind">Game</span>
+          <h3>Idle Breakout</h3>
+          <p class="proj-lede">A Roblox version of the idle brick-breaker, made entirely from 2D interface.</p>
+        </div>
+      </article>
+
+      <article class="proj proj-mini reveal">
+        <div class="proj-shots">
+          <button class="shot-btn" data-full="media/keyboard-module.webp" aria-label="Enlarge image: Keyboard Module">
+            <img src="media/keyboard-module-sm.webp" width="640" height="360" loading="lazy" decoding="async"
+                 alt="The Keyboard Module test place: a character stands on large lettered keys.">
           </button>
         </div>
         <div class="proj-body">
           <span class="card-kind">Module</span>
           <h3>Keyboard Module</h3>
-          <p class="proj-lede">
-            Input handling for keyboard-driven games where response time matters.
-          </p>
+          <p class="proj-lede">A giant keyboard to walk on. Keys sink, click and report which letter was pressed.</p>
           <a class="btn btn-outline btn-sm" href="https://www.roblox.com/games/126819865389590/Keyboard-Module" target="_blank" rel="noopener">
-            View on Roblox
+            Try it
             <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
         </div>
@@ -411,9 +446,13 @@
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="sec-index">Get in touch</span>
-      <h2>Contact</h2>
-      <p class="sec-lede">Open to commissions and contract work. Send me what you're building, what you need
-        scripted, and your timeline. Discord is the fastest way to reach me.</p>
+      <h2>Hire me</h2>
+      <p class="sec-lede">If I messaged you on Discord, just reply there. If not, add <b>udimtwo</b> and tell me:</p>
+      <ul class="spec ask">
+        <li>What the game is, with a link if there is one</li>
+        <li>What you need scripted</li>
+        <li>When you need it</li>
+      </ul>
     </div>
 
     <div class="contact-grid">
@@ -447,7 +486,7 @@
         <span class="contact-body">
           <span class="contact-label">
             <span class="tz-dot" id="tzDot2"></span>
-            <strong>PST</strong> — Pacific Time
+            My local time (Pacific)
           </span>
           <span class="contact-value"><span id="tzTime2">--:--:--</span> <em id="tzState"></em></span>
         </span>
@@ -472,7 +511,7 @@
   <figure class="lightbox-inner" role="dialog" aria-modal="true" aria-label="Enlarged screenshot or trailer">
     <!-- no src="" here: an empty src makes the browser refetch the page URL -->
     <img id="lightboxImg" alt="">
-    <!-- preload="none": the trailer is 14 MB and must cost nothing until played -->
+    <!-- preload="none": the trailer is several MB and must cost nothing until played -->
     <video id="lightboxVideo" controls playsinline preload="none" hidden></video>
     <figcaption id="lightboxCap"></figcaption>
   </figure>
@@ -480,6 +519,6 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="main.js?v=13"></script>
+<script src="main.js?v=14"></script>
 </body>
 </html>

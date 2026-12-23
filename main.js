@@ -22,23 +22,10 @@ function toast(msg) {
 }
 
 /* ============================================================
-   Nav — stuck state, active link, mobile menu, scroll progress
+   Nav — stuck state, active link, scroll progress
    ============================================================ */
 const nav      = $('#nav');
-const navLinks = $('.nav-links');
-const menuBtn  = $('#menuBtn');
 const bar      = $('#scrollBar');
-
-menuBtn.addEventListener('click', () => {
-  const open = navLinks.classList.toggle('open');
-  menuBtn.setAttribute('aria-expanded', String(open));
-});
-navLinks.addEventListener('click', e => {
-  if (e.target.tagName === 'A') {
-    navLinks.classList.remove('open');
-    menuBtn.setAttribute('aria-expanded', 'false');
-  }
-});
 
 const sections = ['top', 'work', 'contact']
   .map(id => document.getElementById(id))
@@ -75,17 +62,14 @@ const revealObserver = new IntersectionObserver((entries, obs) => {
   for (const e of entries) {
     if (e.isIntersecting) { e.target.classList.add('in'); obs.unobserve(e.target); }
   }
-}, { threshold: 0.12, rootMargin: '0px 0px -40px' });
+}, { rootMargin: '0px 0px -40px' });
 
 $$('.reveal').forEach(el => revealObserver.observe(el));
 
 /* ============================================================
-   PST clock
+   Local time clock
    ============================================================ */
 const TZ = 'America/Los_Angeles';
-const fmtHM = new Intl.DateTimeFormat('en-US', {
-  timeZone: TZ, hour: '2-digit', minute: '2-digit', hour12: false
-});
 const fmtHMS = new Intl.DateTimeFormat('en-US', {
   timeZone: TZ, hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false
 });
@@ -96,16 +80,13 @@ function tick() {
     timeZone: TZ, hour: 'numeric', hour12: false
   }).format(now) % 24;
 
-  $('#tzTime').textContent  = fmtHM.format(now);
   $('#tzTime2').textContent = fmtHMS.format(now);
 
   const awake = hour >= 9 && hour < 24;
-  for (const d of [$('#tzDot'), $('#tzDot2')]) {
-    d.classList.toggle('awake', awake);
-    d.classList.toggle('asleep', !awake);
-  }
+  const dot = $('#tzDot2');
+  dot.classList.toggle('awake', awake);
+  dot.classList.toggle('asleep', !awake);
   $('#tzState').textContent = awake ? '· usually reachable' : '· outside usual hours';
-  $('#tzChip').title = `My local time — Pacific Time (${TZ})`;
 }
 tick();
 setInterval(tick, 1000);
@@ -130,8 +111,9 @@ async function copyDiscord(btn) {
   }
   btn.classList.add('copied');
   const label = btn.querySelector('.copy-label');
-  const original = label ? label.textContent : '';
-  if (label) label.textContent = 'copied!';
+  // remember the first text, so a double click can't save "Copied" as the label
+  const original = btn.dataset.label ??= label ? label.textContent : '';
+  if (label) label.textContent = 'Copied: ' + text;
   toast(`Discord handle copied — ${text}`);
   setTimeout(() => {
     btn.classList.remove('copied');
@@ -303,7 +285,11 @@ addEventListener('keydown', e => {
   // parse time (hidden tab, late fonts) and would otherwise never recover.
   new ResizeObserver(resize).observe(cv);
   addEventListener('resize', resize);   // belt-and-braces; resize() no-ops when unchanged
-  document.addEventListener('visibilitychange', () => document.hidden ? stop() : start());
+  // only draw while the hero is on screen: saves battery on the rest of a long page
+  let onScreen = true;
+  const update = () => (onScreen && !document.hidden) ? start() : stop();
+  new IntersectionObserver(([e]) => { onScreen = e.isIntersecting; update(); }).observe(cv);
+  document.addEventListener('visibilitychange', update);
 
   resize();
   if (reduced) {
